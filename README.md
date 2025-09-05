@@ -1,6 +1,8 @@
 # Tiny-SD
 
-This Plugin is a Stable Diffusion Image generator
+Generates high-quality images from text prompts. It translates textual descriptions into unique visual art, giving the system a powerful creative output.
+
+Original model: [segmind/tiny-sd](https://huggingface.co/segmind/tiny-sd)
 
 ---
 ## Plugin Config
@@ -17,19 +19,4 @@ aeon_plugin:
   height: 512
   negative_prompt: ""
 ```
-
-## Plugin Structure
-
-The plugin is organized into a single directory that contains its configuration and main script.
-
-```
-plugins/
-└── tiny-sd/
-    ├── model/
-    ├── config.yml
-    ├── requirements.txt
-    └── main.py
-
-```
-
 
