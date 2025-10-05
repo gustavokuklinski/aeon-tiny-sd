@@ -89,6 +89,12 @@ def run_plugin(prompt: str, **kwargs) -> None:
         image.save(filepath)
         print_success_message(f"Image saved to {filepath}")
 
+        return {
+            "message": f"{prompt}\n\n{filepath}",
+            "source": "aeon-tiny-sd",
+            "filepath": filepath
+        }
+
     except Exception as e:
         print_error_message(f"An error occurred during image generation: {e}")
         return
