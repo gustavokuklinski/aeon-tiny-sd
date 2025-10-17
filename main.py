@@ -78,8 +78,9 @@ def run_plugin(prompt: str, **kwargs) -> None:
     try:
         image = pipe(
             prompt=prompt,
-            width=512,
-            height=512,
+            width=plugin_config.get("width"),
+            height=plugin_config.get("height"),
+            negative_prompt=plugin_config.get("negative_prompt")
         ).images[0]
 
         unique_name = hashlib.md5(prompt.encode('utf-8')).hexdigest()
